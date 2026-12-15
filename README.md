@@ -47,10 +47,10 @@
 
 | Category | Technologies |
 | :--- | :---: |
-| **Languages** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,cs,python,cpp,javascript&theme=dark" alt="Languages" /></a> |
-| **Backend** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=spring,dotnet,nodejs,express,hibernate&theme=dark" alt="Backend" /></a> |
+| **Languages** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,cs,python,cpp,javascript,ts&theme=dark" alt="Languages" /></a> |
+| **Backend** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=spring,dotnet,fastapi,nodejs,express,hibernate&theme=dark" alt="Backend" /></a> |
 | **Frontend** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,html,css,bootstrap&theme=dark" alt="Frontend" /></a> |
-| **Database & Tools** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,postman,maven,vscode,docker&theme=dark" alt="Tools" /></a> |
+| **Database & Tools** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,postman,maven,vscode,docker&theme=dark" alt="Tools" /></a> |
 
 </div>
 
@@ -147,7 +147,26 @@
 </td>
 </tr>
 <tr>
-<td width="50%" colspan="2" align="center">
+<td width="50%">
+
+### [📈 StockAI](https://github.com/dipakfirake/StockAI)
+**AI Market Intelligence & Paper Trading Platform**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+</p>
+
+> Full-stack NSE/BSE research & paper trading platform featuring **Multi-Model AI Scoring**, **Automated Pro Chartist overlays**, **F&O Analytics**, **14-Universe Swing Screener**, and **Walk-Forward Backtesting**.
+
+[![View Code](https://img.shields.io/badge/▶_View_Repository-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dipakfirake/StockAI)
+
+</td>
+<td width="50%">
 
 ### [✈️ TourBlocks](https://github.com/dipakfirake/TourBlocks)
 **Tour Booking Platform**
